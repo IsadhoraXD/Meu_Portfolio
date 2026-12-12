@@ -7,18 +7,18 @@ class Pagina
         $paginas = [
             'inicio' => [
                 'slug' => 'inicio',
-                'titulo' => 'Olá, mundo!',
-                'descricao' => 'Um mini site demonstrando o padrão MVC com PHP puro.'
+                'titulo' => 'ISADHORA ARENDT',
+                'descricao' => 'Explorando as fronteiras entre código e estética digital.'
             ],
             'sobre' => [
                 'slug' => 'sobre',
-                'titulo' => 'Sobre o projeto',
-                'descricao' => 'Conheça como Model, View e Controller trabalham juntos.'
+                'titulo' => 'MEUS PROJETOS',
+                'descricao' => 'Catálogos, jogos e sites, meus trabalhos mais variados que podem te inspirar (acesso via Github.)'
             ],
             'contato' => [
                 'slug' => 'contato',
-                'titulo' => 'Contato',
-                'descricao' => 'Uma terceira página para demonstrar a navegação.'
+                'titulo' => 'GET IN TOUCH // CONTATO',
+                'descricao' => 'Vamos criar algo incrível juntos? Entre em contato através dos canais abaixo.'
             ]
         ];
 

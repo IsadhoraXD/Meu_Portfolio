@@ -1,6 +1,6 @@
 <footer class="rodape">
     <div class="container rodape-conteudo">
-        <p>Mini Site MVC — Exemplo didático com PHP puro.</p>
-        <small>&copy; <?= date('Y') ?> · Projeto educacional</small>
+        <p>Portfólio MVC — Desenvolvido com PHP e CSS.</p>
+        <small>&copy; <?= date('Y') ?> ✦ Todos os direitos reservados</small>
     </div>
 </footer>

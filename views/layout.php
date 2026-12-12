@@ -9,8 +9,8 @@ $arquivoPagina = __DIR__ . '/paginas/' . $pagina['slug'] . '.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="<?= htmlspecialchars($pagina['descricao'], ENT_QUOTES, 'UTF-8') ?>">
-    <title><?= htmlspecialchars($pagina['titulo'], ENT_QUOTES, 'UTF-8') ?> | Mini Site MVC</title>
-    <link rel="stylesheet" href="public/css/estilo.css">
+    <title><?= htmlspecialchars($pagina['titulo'], ENT_QUOTES, 'UTF-8') ?> | Portfólio MVC</title>
+    <link rel="stylesheet" href="public/css/estilo.css?v=<?= time() ?>">
 </head>
 <body>
     <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
